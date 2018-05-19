@@ -35,7 +35,7 @@ Install pip3 -
 sudo apt-get -y install python3-pip
 
 Virtualenv -
-pip3 install virtualenv
+pip3 install virtualenv  
 virtualenv -p python3.6 inlaffe
 
 
