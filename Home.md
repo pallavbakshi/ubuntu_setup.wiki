@@ -38,7 +38,25 @@ Virtualenv -
 pip3 install virtualenv  
 virtualenv -p python3.6 inlaffe
 
+Nodejs -  
+https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
+Do exactly like the link. Just copy paste.
 
+Install Java -  
+sudo apt install oracle-java8-installer  
+
+Link - https://websiteforstudents.com/how-to-install-oracle-java-jdk8-on-ubuntu-16-04-17-10-18-04-desktops/
+
+Android Studio -
+Download  
+Unzip in /opt  
+run .studio.sh in bin
+For KVM step, https://developer.android.com/studio/run/emulator-acceleration?utm_source=android-studio#vm-linux
+
+Link - https://askubuntu.com/questions/634082/how-to-install-android-studio-on-ubuntu
+
+React Native (on Android) -
+Link - https://facebook.github.io/react-native/docs/running-on-device.html
 
 
 
