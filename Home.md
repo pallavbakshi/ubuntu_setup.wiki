@@ -63,6 +63,9 @@ Follow the installation guide from FB.
 Before running the App:  
 $sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 lib32z1 libbz2-1.0:i386
 
+After running the app -
+adb reverse tcp:8081 tcp:8081
+
 Link - https://stackoverflow.com/questions/41181412/unable-to-build-react-native-2-project-to-phone
 
 
