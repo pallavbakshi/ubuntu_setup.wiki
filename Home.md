@@ -10,6 +10,9 @@ sudo apt-get install python3.6
 
 Link - http://ubuntuhandbook.org/index.php/2017/07/install-python-3-6-1-in-ubuntu-16-04-lts/
 
+Bash-it theme -  
+https://github.com/Bash-it/bash-it#themes
+
 How to install Albert spotlight (set ctrl + space as default) -  
 sudo add-apt-repository ppa:noobslab/macbuntu  
 sudo apt-get update  
